@@ -2,13 +2,15 @@
 
 Ce dépôt rassemble des travaux pratiques et des projets réalisés autour de la cybersécurité, de l'informatique et du développement.
 
-
-## Sommaire
+<br><br>
+<h2 align="center">Sommaire</h2>
 <p align="center">
-[Cybersécurité](#cybersécurité) - [Informatique](#informatique) - [Développement](#développement)
+<a href="#cybersécurité">Cybersécurité</a> - <a href="#informatique">Informatique</a> - <a href="#développemente">Développement</a>
 </p>
 
-<br><br><br><br>
+---
+
+<br><br>
 <h2 align="center">Cybersécurité</h2>
 
 

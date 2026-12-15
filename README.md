@@ -3,13 +3,12 @@
 Ce dépôt rassemble des travaux pratiques et des projets réalisés autour de la cybersécurité, de l'informatique et du développement.
 
 
-<h2 align="center">Sommaire</h2>
+## Sommaire
+<p align="center">
+[Cybersécurité](#cybersécurité) - [Informatique](#informatique) - [Développement](#développement)
+</p>
 
-- [Cybersécurité](#cybersécurité)
-- [Informatique](#informatique)
-- [Développement](#développement)
-
-
+<br><br><br><br>
 <h2 align="center">Cybersécurité</h2>
 
 
@@ -22,7 +21,7 @@ Exercices et démonstrations pédagogiques autour des vulnérabilités web, de l
 | [Faille-XSS](./Cybersécurité/Faille-XSS/) | Exemples de vulnérabilité XSS et de protection, dont une démonstration Docker et un environnement DVWA. Voir les [instructions XSS](./Cybersécurité/Faille-XSS/Docker-B3-XSS-Demonstration/README.md) et le [guide DVWA](./Cybersécurité/Faille-XSS/Docker-DVWA/README.md). |
 | [ScanneurDePorts](./Cybersécurité/ScanneurDePorts/) | Scanner de ports écrit en Python. Consulter le [README du projet](./Cybersécurité/ScanneurDePorts/README.md). |
 
-
+<br><br>
 <h2 align="center">Informatique</h2>
 
 Travaux pratiques portant sur les échanges HTTP et la sauvegarde de bases de données.
@@ -32,7 +31,7 @@ Travaux pratiques portant sur les échanges HTTP et la sauvegarde de bases de do
 | [HTTP-Jeu-de-piste](./Informatique/HTTP-Jeu-de-piste/) | Exercices de découverte et de test de requêtes HTTP, accompagnés d'une collection Postman. |
 | [TP-Sauvegarde-MySQL](./Informatique/TP-Sauvegarde-MySQL/) | Projet de sauvegarde et de gestion d'une base MySQL/MariaDB à l'aide de scripts PHP. Voir le [README du TP](./Informatique/TP-Sauvegarde-MySQL/README.md). |
 
-
+<br><br>
 <h2 align="center">Développement</h2>
 
 Projets web, applications Flutter et exercices autour de Node.js.
